@@ -37,22 +37,22 @@ Total: **674,122** lines of code across **85** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,401 · **Forks**: 635 · **Open issues**: 291 · **Contributors**: 25
+- **Stars**: 5,401 · **Forks**: 636 · **Open issues**: 292 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 76 · **Open PRs**: 5 · **Closed issues**: 252 · **Open issues**: 39 · **Commits**: 869
+- **Releases**: 38 · **Merged PRs**: 76 · **Open PRs**: 6 · **Closed issues**: 252 · **Open issues**: 40 · **Commits**: 869
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 1 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 7 | 4 | 1 | 1 | 11 |
-| 90d | 2026-09-03 | 0 | 7 | 4 | 1 | 1 | 11 |
-| last180d | 2026-06-05 | 0 | 10 | 4 | 1 | 2 | 11 |
-| 360d | 2025-12-07 | 0 | 13 | 4 | 2 | 6 | 14 |
-| last720d | 2024-12-12 | 2 | 19 | 5 | 14 | 11 | 42 |
+| 30d | 2026-11-04 | 0 | 1 | 4 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 0 | 7 | 5 | 1 | 2 | 11 |
+| 90d | 2026-09-05 | 0 | 7 | 5 | 1 | 2 | 11 |
+| last180d | 2026-06-07 | 0 | 10 | 5 | 1 | 3 | 11 |
+| 360d | 2025-12-09 | 0 | 13 | 5 | 2 | 7 | 14 |
+| last720d | 2024-12-14 | 2 | 19 | 6 | 14 | 12 | 42 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for python-pinyin lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:42:23Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:37:09Z._
