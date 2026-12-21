@@ -14,14 +14,14 @@ x install python-pinyin
 
 ## Code insight
 
-Total: **674,122** lines of code across **85** files in the top 5 languages.
+Total: **680,000** lines of code across **85** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 567,734 | 0 | 0 | 2 |
-| Python | 104,115 | 541 | 1,056 | 68 |
-| ReStructuredText | 1,712 | 0 | 817 | 12 |
-| Makefile | 230 | 6 | 51 | 2 |
+| Json | 570,810 | 0 | 0 | 2 |
+| Python | 106,861 | 567 | 1,086 | 68 |
+| ReStructuredText | 1,765 | 0 | 820 | 12 |
+| Makefile | 233 | 6 | 53 | 2 |
 | Batch | 212 | 1 | 29 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.55.0` (2025-07-20)
-- **Last commit**: 2026-11-01
+- **Latest**: `v0.56.0` (2026-12-20)
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
-- **Stars**: 5,405 · **Forks**: 639 · **Open issues**: 292 · **Contributors**: 25
+- **Stars**: 5,405 · **Forks**: 640 · **Open issues**: 292 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 79 · **Open PRs**: 9 · **Closed issues**: 252 · **Open issues**: 40 · **Commits**: 869
+- **Releases**: 39 · **Merged PRs**: 79 · **Open PRs**: 10 · **Closed issues**: 258 · **Open issues**: 34 · **Commits**: 886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 3 | 7 | 0 | 1 | 0 |
-| last60d | 2026-10-21 | 0 | 5 | 8 | 1 | 1 | 9 |
-| 90d | 2026-09-21 | 0 | 10 | 8 | 1 | 2 | 11 |
-| last180d | 2026-06-23 | 0 | 12 | 8 | 1 | 2 | 11 |
-| 360d | 2025-12-25 | 0 | 16 | 8 | 2 | 7 | 14 |
-| last720d | 2024-12-30 | 2 | 22 | 9 | 11 | 12 | 42 |
+| 30d | 2026-11-21 | 1 | 3 | 8 | 0 | 1 | 11 |
+| last60d | 2026-10-22 | 1 | 5 | 9 | 1 | 1 | 22 |
+| 90d | 2026-09-22 | 1 | 10 | 9 | 2 | 1 | 26 |
+| last180d | 2026-06-24 | 1 | 12 | 9 | 2 | 1 | 26 |
+| 360d | 2025-12-26 | 1 | 16 | 9 | 7 | 2 | 29 |
+| last720d | 2024-12-31 | 3 | 22 | 10 | 17 | 6 | 59 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for python-pinyin lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:47:35Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:19:26Z._
