@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,411 · **Forks**: 656 · **Open issues**: 294 · **Contributors**: 28
+- **Stars**: 5,412 · **Forks**: 660 · **Open issues**: 294 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 80 · **Open PRs**: 24 · **Closed issues**: 258 · **Open issues**: 36 · **Commits**: 886
+- **Releases**: 39 · **Merged PRs**: 80 · **Open PRs**: 27 · **Closed issues**: 258 · **Open issues**: 36 · **Commits**: 886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 3 | 21 | 0 | 3 | 8 |
-| last60d | 2026-10-29 | 1 | 6 | 22 | 0 | 3 | 15 |
-| 90d | 2026-09-29 | 1 | 11 | 23 | 2 | 3 | 26 |
-| last180d | 2026-07-01 | 1 | 12 | 23 | 2 | 3 | 26 |
-| 360d | 2026-01-02 | 1 | 17 | 23 | 7 | 4 | 28 |
-| last720d | 2025-01-07 | 3 | 22 | 24 | 17 | 8 | 58 |
+| 30d | 2026-11-29 | 1 | 3 | 24 | 0 | 3 | 8 |
+| last60d | 2026-10-30 | 1 | 5 | 25 | 0 | 3 | 15 |
+| 90d | 2026-09-30 | 1 | 11 | 26 | 2 | 3 | 26 |
+| last180d | 2026-07-02 | 1 | 12 | 26 | 2 | 3 | 26 |
+| 360d | 2026-01-03 | 1 | 16 | 26 | 7 | 4 | 28 |
+| last720d | 2025-01-08 | 3 | 22 | 27 | 17 | 8 | 58 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for python-pinyin lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:01:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:08:27Z._
